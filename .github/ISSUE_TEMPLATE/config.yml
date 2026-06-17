@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: PageForge Documentation
+    url: https://github.com/cowebsLB/Pageforge/tree/main/Docs
+    about: Check the docs before opening a support-style issue.

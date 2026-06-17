@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pf-accent: #d97706;
+  --pf-ink: #0f172a;
+  --pf-paper: #f8fafc;
+  --pf-panel: #111827;
+  --pf-muted: #94a3b8;
+  --pf-line: rgba(148, 163, 184, 0.18);
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
